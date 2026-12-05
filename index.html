@@ -157,11 +157,13 @@
     .home-apps h2{margin-bottom:18px}
     .home-app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
     .home-app-entry{display:grid;grid-template-columns:clamp(76px,19vw,132px) minmax(0,1fr);gap:14px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
-    .home-app-entry img{display:block;width:100%;height:auto;border-radius:7px;background:#1b1b1b}
+    .home-app-entry>img{display:block;width:100%;height:auto;border-radius:7px;background:#1b1b1b}
     .home-app-entry h3{font-size:clamp(16px,2.5vw,23px);margin:0 0 6px;line-height:1.3}
     .home-app-entry p{margin:0 0 10px;color:#cfcfcf;line-height:1.5;font-size:clamp(13px,2vw,16px)}
-    .home-app-entry a{display:inline-flex;align-items:center;min-height:44px;padding:3px 11px;border:1px solid #555;border-radius:8px;color:#fff;line-height:1.3}
-    .home-app-entry a:hover{background:#252525}
+    .store-badges{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+    .store-badge{display:inline-flex;align-items:center;max-width:100%;min-height:44px}
+    .store-badge img{display:block;width:120px;max-width:100%;height:auto}
+    .store-badge-play img{width:148px}
     .home-apps a:focus-visible{outline:2px solid #d6b36a;outline-offset:4px}
     @media (max-width:760px){.home-app-grid{grid-template-columns:1fr}}
     .sns-links{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:6px 22px;max-width:960px}
@@ -205,7 +207,9 @@
         <div>
           <h3 id="jomon-pix-heading">JOMON PIX</h3>
           <p>写真を外部の画像処理サーバーに送らずに加工できる写真編集アプリ。</p>
-          <a href="https://apps.apple.com/jp/app/id6834816768" aria-label="JOMON PIXをApp Storeで見る">App Storeで見る</a>
+          <div class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/jp/app/id6834816768" aria-label="JOMON PIXをApp Storeで見る"><img src="assets/stores/apple-ja-jp.svg" width="109" height="40" alt="App Storeからダウンロード"></a>
+          </div>
         </div>
       </article>
       <article class="home-app-entry" aria-labelledby="minyase-heading">
@@ -213,7 +217,9 @@
         <div>
           <h3 id="minyase-heading">みんやせ</h3>
           <p>体重を記録して、仲間と一緒に続けられるダイエットアプリ。</p>
-          <a href="https://apps.apple.com/jp/app/id6808256800" aria-label="みんやせをApp Storeで見る">App Storeで見る</a>
+          <div class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/jp/app/id6808256800" aria-label="みんやせをApp Storeで見る"><img src="assets/stores/apple-ja-jp.svg" width="109" height="40" alt="App Storeからダウンロード"></a>
+          </div>
         </div>
       </article>
       <article class="home-app-entry" aria-labelledby="jomon-eats-heading">
@@ -221,7 +227,9 @@
         <div>
           <h3 id="jomon-eats-heading">JOMON EATS</h3>
           <p>料理は届かない。デリバリー気分だけ楽しむジョークアプリ。</p>
-          <a href="https://apps.apple.com/jp/app/id6778387921" aria-label="JOMON EATSをApp Storeで見る">App Storeで見る</a>
+          <div class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/jp/app/id6778387921" aria-label="JOMON EATSをApp Storeで見る"><img src="assets/stores/apple-ja-jp.svg" width="109" height="40" alt="App Storeからダウンロード"></a>
+          </div>
         </div>
       </article>
       <article class="home-app-entry" aria-labelledby="kanatake-heading">
@@ -229,7 +237,10 @@
         <div>
           <h3 id="kanatake-heading">おにぎり屋かなたけ</h3>
           <p>おにぎりのメニューやキッチンカーの出店予定をチェック。</p>
-          <a href="https://apps.apple.com/jp/app/id6760612778" aria-label="おにぎり屋かなたけをApp Storeで見る">App Storeで見る</a>
+          <div class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/jp/app/id6760612778" aria-label="おにぎり屋かなたけをApp Storeで見る"><img src="assets/stores/apple-ja-jp.svg" width="109" height="40" alt="App Storeからダウンロード"></a>
+            <a class="store-badge store-badge-play" href="https://play.google.com/store/apps/details?id=com.kanatake.app&amp;hl=ja" aria-label="おにぎり屋かなたけをGoogle Playで入手"><img src="assets/stores/play-ja.png" width="646" height="250" alt="Google Playで手に入れよう"></a>
+          </div>
         </div>
       </article>
     </div>

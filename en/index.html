@@ -80,11 +80,13 @@
     .home-apps h2{margin-bottom:18px}
     .home-app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
     .home-app-entry{display:grid;grid-template-columns:clamp(76px,19vw,132px) minmax(0,1fr);gap:14px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
-    .home-app-entry img{display:block;width:100%;height:auto;border-radius:7px;background:#1b1b1b}
+    .home-app-entry>img{display:block;width:100%;height:auto;border-radius:7px;background:#1b1b1b}
     .home-app-entry h3{font-size:clamp(16px,2.5vw,23px);margin:0 0 6px;line-height:1.3}
     .home-app-entry p{margin:0 0 10px;color:#cfcfcf;line-height:1.5;font-size:clamp(13px,2vw,16px)}
-    .home-app-entry a{display:inline-flex;align-items:center;min-height:44px;padding:3px 11px;border:1px solid #555;border-radius:8px;color:#fff;line-height:1.3}
-    .home-app-entry a:hover{background:#252525}
+    .store-badges{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+    .store-badge{display:inline-flex;align-items:center;max-width:100%;min-height:44px}
+    .store-badge img{display:block;width:132px;max-width:100%;height:auto}
+    .store-badge-play img{width:169px}
     .home-apps a:focus-visible{outline:2px solid #d6b36a;outline-offset:4px}
     @media (max-width:760px){.home-app-grid{grid-template-columns:1fr}}
     .sns-links{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:6px 22px;max-width:960px}
@@ -128,7 +130,9 @@
         <div>
           <h3 id="jomon-pix-heading">JOMON PIX</h3>
           <p>Edit photos without sending them to an external image-processing server.</p>
-          <a href="https://apps.apple.com/jp/app/id6834816768" aria-label="View JOMON PIX on the App Store">App Store</a>
+          <div class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/jp/app/id6834816768" aria-label="View JOMON PIX on the App Store"><img src="../assets/stores/apple-en-us.svg" width="120" height="40" alt="Download on the App Store"></a>
+          </div>
         </div>
       </article>
       <article class="home-app-entry" aria-labelledby="minyase-heading">
@@ -136,7 +140,9 @@
         <div>
           <h3 id="minyase-heading">みんやせ</h3>
           <p>Track your weight and keep going with friends.</p>
-          <a href="https://apps.apple.com/jp/app/id6808256800" aria-label="View みんやせ on the App Store">App Store</a>
+          <div class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/jp/app/id6808256800" aria-label="View みんやせ on the App Store"><img src="../assets/stores/apple-en-us.svg" width="120" height="40" alt="Download on the App Store"></a>
+          </div>
         </div>
       </article>
       <article class="home-app-entry" aria-labelledby="jomon-eats-heading">
@@ -144,7 +150,9 @@
         <div>
           <h3 id="jomon-eats-heading">JOMON EATS</h3>
           <p>A parody food delivery app. No real orders or deliveries.</p>
-          <a href="https://apps.apple.com/jp/app/id6778387921" aria-label="View JOMON EATS on the App Store">App Store</a>
+          <div class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/jp/app/id6778387921" aria-label="View JOMON EATS on the App Store"><img src="../assets/stores/apple-en-us.svg" width="120" height="40" alt="Download on the App Store"></a>
+          </div>
         </div>
       </article>
       <article class="home-app-entry" aria-labelledby="kanatake-heading">
@@ -152,7 +160,10 @@
         <div>
           <h3 id="kanatake-heading">おにぎり屋かなたけ</h3>
           <p>Browse the onigiri menu and check the food truck’s schedule.</p>
-          <a href="https://apps.apple.com/jp/app/id6760612778" aria-label="View おにぎり屋かなたけ on the App Store">App Store</a>
+          <div class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/jp/app/id6760612778" aria-label="View おにぎり屋かなたけ on the App Store"><img src="../assets/stores/apple-en-us.svg" width="120" height="40" alt="Download on the App Store"></a>
+            <a class="store-badge store-badge-play" href="https://play.google.com/store/apps/details?id=com.kanatake.app&amp;hl=en" aria-label="Get Kanatake on Google Play"><img src="../assets/stores/play-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+          </div>
         </div>
       </article>
     </div>
