@@ -77,18 +77,14 @@
     .footer{border-top:1px solid var(--line);padding:24px 6vw;color:#aaa}
 
     /* ===== NEWS / APPS ===== */
-    .home-news{padding-top:26px;padding-bottom:26px}
-    .home-news h2,.home-apps h2{margin-bottom:12px}
-    .home-announcement{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:0}
-    .home-announcement time{color:#aaa;font-size:.875rem;white-space:nowrap}
-    .home-announcement a{color:#f0f0f0;text-decoration:underline;text-underline-offset:.25em}
+    .home-apps h2{margin-bottom:12px}
     .home-app-entry{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 0}
     .home-app-entry + .home-app-entry{border-top:1px solid var(--line)}
     .home-app-entry h3{font-size:clamp(18px,3vw,24px);margin:0 0 4px}
     .home-app-entry p{margin:0;color:#cfcfcf;line-height:1.55}
     .home-app-entry a{display:inline-flex;flex:none;align-items:center;min-height:44px;padding:0 14px;border:1px solid #555;border-radius:8px;color:#fff;white-space:nowrap}
     .home-app-entry a:hover{background:#252525}
-    .home-news a:focus-visible,.home-apps a:focus-visible{outline:2px solid #d6b36a;outline-offset:4px}
+    .home-apps a:focus-visible{outline:2px solid #d6b36a;outline-offset:4px}
     @media (max-width:520px){.home-app-entry{align-items:flex-start;flex-direction:column;gap:8px}.home-app-entry a{width:max-content}}
   </style>
 </head>
@@ -99,7 +95,6 @@
   <section class="hero" id="home">
     <img src="../hero.jpg?v=32" alt="Key Visual">
     <nav class="hero-nav" aria-label="Primary">
-      <a href="#news">News</a>
       <a href="#apps">Apps</a>
       <a href="#collection">JOMON Collection</a>
       <a href="#coin">JOMON COIN</a>
@@ -112,13 +107,6 @@
     </div>
   </section>
 
-  <section class="block home-news" id="news" aria-labelledby="news-heading">
-    <h2 id="news-heading">News</h2>
-    <p class="home-announcement">
-      <time datetime="2026-12-05">Dec 5, 2026</time>
-      <a href="https://apps.apple.com/jp/app/jomon-pix/id6834816768">JOMON PIX 1.1.4 is now available</a>
-    </p>
-  </section>
   <section class="block home-apps" id="apps" aria-labelledby="apps-heading">
     <h2 id="apps-heading">Apps</h2>
     <article class="home-app-entry" aria-labelledby="pix-heading">
