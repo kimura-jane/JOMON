@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <title>JOMON — EN</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="JOMON Collection and works.">
+  <meta name="description" content="Official site of Jomon Kusama. Find apps and explore JOMON Collection.">
   <meta property="og:image" content="../og.jpg">
   <link rel="icon" href="../icon.png" type="image/png">
   <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
@@ -75,6 +75,21 @@
     .name{margin:0 0 6px 0;font-size:clamp(18px,2.6vw,22px);font-weight:700}
 
     .footer{border-top:1px solid var(--line);padding:24px 6vw;color:#aaa}
+
+    /* ===== NEWS / APPS ===== */
+    .home-news{padding-top:26px;padding-bottom:26px}
+    .home-news h2,.home-apps h2{margin-bottom:12px}
+    .home-announcement{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:0}
+    .home-announcement time{color:#aaa;font-size:.875rem;white-space:nowrap}
+    .home-announcement a{color:#f0f0f0;text-decoration:underline;text-underline-offset:.25em}
+    .home-app-entry{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 0}
+    .home-app-entry + .home-app-entry{border-top:1px solid var(--line)}
+    .home-app-entry h3{font-size:clamp(18px,3vw,24px);margin:0 0 4px}
+    .home-app-entry p{margin:0;color:#cfcfcf;line-height:1.55}
+    .home-app-entry a{display:inline-flex;flex:none;align-items:center;min-height:44px;padding:0 14px;border:1px solid #555;border-radius:8px;color:#fff;white-space:nowrap}
+    .home-app-entry a:hover{background:#252525}
+    .home-news a:focus-visible,.home-apps a:focus-visible{outline:2px solid #d6b36a;outline-offset:4px}
+    @media (max-width:520px){.home-app-entry{align-items:flex-start;flex-direction:column;gap:8px}.home-app-entry a{width:max-content}}
   </style>
 </head>
 <body>
@@ -84,6 +99,8 @@
   <section class="hero" id="home">
     <img src="../hero.jpg?v=32" alt="Key Visual">
     <nav class="hero-nav" aria-label="Primary">
+      <a href="#news">News</a>
+      <a href="#apps">Apps</a>
       <a href="#collection">JOMON Collection</a>
       <a href="#coin">JOMON COIN</a>
       <a href="#about">About</a>
@@ -95,6 +112,30 @@
     </div>
   </section>
 
+  <section class="block home-news" id="news" aria-labelledby="news-heading">
+    <h2 id="news-heading">News</h2>
+    <p class="home-announcement">
+      <time datetime="2026-12-05">Dec 5, 2026</time>
+      <a href="https://apps.apple.com/jp/app/jomon-pix/id6834816768">JOMON PIX 1.1.4 is now available</a>
+    </p>
+  </section>
+  <section class="block home-apps" id="apps" aria-labelledby="apps-heading">
+    <h2 id="apps-heading">Apps</h2>
+    <article class="home-app-entry" aria-labelledby="pix-heading">
+      <div>
+        <h3 id="pix-heading">JOMON PIX</h3>
+        <p>Edit your photos without sending them to an external image-processing server.</p>
+      </div>
+      <a href="https://apps.apple.com/jp/app/jomon-pix/id6834816768" aria-label="View JOMON PIX on the App Store">View on the App Store</a>
+    </article>
+    <article class="home-app-entry" aria-labelledby="minya-heading">
+      <div>
+        <h3 id="minya-heading">みんやせ</h3>
+        <p>Track your weight and keep going together with friends.</p>
+      </div>
+      <a href="https://apps.apple.com/jp/app/id6808256800" aria-label="View Minyase on the App Store">View on the App Store</a>
+    </article>
+  </section>
   <!-- JOMON COLLECTION -->
   <section class="block" id="collection">
     <h2>JOMON Collection</h2>
